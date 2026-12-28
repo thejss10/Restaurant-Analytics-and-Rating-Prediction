@@ -409,7 +409,7 @@ The prediction result is displayed on a scale of 0 to 5, together with a rating 
 
 # 7. Dashboard Screenshots
 
-The following screenshots can be used to demonstrate the application.
+The following screenshots demonstrate the application's interface and functionality.
 
 ### Overview
 
@@ -447,13 +447,13 @@ Follow these instructions to run the project locally.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/thejss10/Restaurant-Analytics-and-Rating-Prediction.git
 ```
 
 ### Step 2: Navigate to the Project Directory
 
 ```bash
-cd Cognifyz_Internship
+cd Restaurant-Analytics-and-Rating-Prediction
 ```
 
 ### Step 3: Install Dependencies
@@ -557,9 +557,9 @@ Electronics and Communication Engineering Student
 
 Data Science Intern – Cognifyz Technologies
 
-GitHub: YOUR_GITHUB_PROFILE_URL
+GitHub: [thejss10](https://github.com/thejss10)
 
-LinkedIn: YOUR_LINKEDIN_PROFILE_URL
+LinkedIn: [Add your LinkedIn profile URL]
 
 ---
 
