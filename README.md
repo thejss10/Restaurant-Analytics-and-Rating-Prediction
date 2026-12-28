@@ -14,6 +14,12 @@ The project applies data analysis, exploratory data analysis, feature engineerin
 
 Additionally, an interactive web-based analytics dashboard was developed using Streamlit and Plotly. The dashboard allows users to explore restaurant information, compare different attributes, filter records and estimate restaurant ratings using a trained Random Forest regression model.
 
+### Live Dashboard
+
+Explore the deployed application:
+
+[Launch Restaurant Intelligence Dashboard](https://restaurant-intelligence-thejss10.streamlit.app/)
+
 ### Project Objectives
 
 - Analyze restaurant distribution across different cities.
